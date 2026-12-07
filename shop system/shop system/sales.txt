@@ -1,0 +1,48 @@
+----- RECEIPT -----
+Customer: alif
+Served by: cashier (Cashier)
+1 x chips at 15.0
+TOTAL: 15.00
+------------------------------
+----- RECEIPT -----
+Customer: alif
+Served by: cashier (Cashier)
+3 x cake at 150.0
+TOTAL: 450.00
+------------------------------
+----- RECEIPT -----
+Customer: aliff
+Served by: cashier (Cashier)
+1 x cake at 150.0
+TOTAL: 150.00
+------------------------------
+----- RECEIPT -----
+Customer: aliff
+Served by: cashier (Cashier)
+1 x burger at 200.0
+TOTAL: 200.00
+------------------------------
+----- RECEIPT -----
+Customer: aliff
+Served by: cashier (Cashier)
+1 x chips at 20.0
+TOTAL: 20.00
+------------------------------
+----- RECEIPT -----
+Customer: aliff
+Served by: cashier (Cashier)
+1 x chips at 20.0
+TOTAL: 20.00
+------------------------------
+----- RECEIPT -----
+Customer: aliff
+Served by: cashier (Cashier)
+1 x burger at 200.0
+TOTAL: 200.00
+------------------------------
+----- RECEIPT -----
+Customer: alif
+Served by: owner (Owner)
+1 x cake at 150.0
+TOTAL: 150.00
+------------------------------
